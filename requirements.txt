@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+openai
+pdf2docx
+opencv-python-headless==4.8.0.74
+numpy==1.26.4
+tavily-python
+python-dotenv
+requests
